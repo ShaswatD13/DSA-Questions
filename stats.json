@@ -1,12 +1,12 @@
 {
-  "totalSolved": 53,
+  "totalSolved": 54,
   "currentStreak": 1,
   "maxStreak": 4,
-  "lastSyncDate": "2026-11-28",
+  "lastSyncDate": "2026-12-03",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 23,
-    "medium": 21,
+    "medium": 22,
     "hard": 3,
     "basic": 6
   },
@@ -63,7 +63,8 @@
     "LeetCode_Balanced_Binary_Tree": true,
     "GeeksForGeeks_Police_and_Thieves": true,
     "LeetCode_Middle_of_the_Linked_List": true,
-    "LeetCode_Climbing_Stairs": true
+    "LeetCode_Climbing_Stairs": true,
+    "LeetCode_K-diff_Pairs_in_an_Array": true
   },
   "activityHistory": {
     "2026-09-08": 1,
@@ -88,9 +89,10 @@
     "2026-11-14": 1,
     "2026-11-15": 1,
     "2026-11-24": 1,
-    "2026-11-28": 1
+    "2026-11-28": 1,
+    "2026-12-03": 1
   },
   "todayProblems": [
-    "Climbing Stairs"
+    "K-diff Pairs in an Array"
   ]
 }
