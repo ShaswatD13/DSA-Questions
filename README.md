@@ -54,3 +54,4 @@
 | 52 | [Middle of the Linked List](./LeetCode/Easy/Middle%20of%20the%20Linked%20List) | [LeetCode](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | 24 Nov 2026 | 08:47 am |
 | 53 | [Climbing Stairs](./LeetCode/Easy/Climbing%20Stairs) | [LeetCode](https://leetcode.com/problems/climbing-stairs/) | Easy | 28 Nov 2026 | 05:37 pm |
 | 54 | [K-diff Pairs in an Array](./LeetCode/Medium/K-diff%20Pairs%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/k-diff-pairs-in-an-array/) | Medium | 03 Dec 2026 | 11:16 pm |
+| 55 | [Recursive Sequence](./GeeksForGeeks/Easy/Recursive%20Sequence) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/recursive-sequence1611/1?page=1&category=Recursion&sortBy=difficulty) | Easy | 04 Dec 2026 | 02:28 pm |
