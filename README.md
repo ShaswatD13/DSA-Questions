@@ -57,3 +57,4 @@
 | 55 | [Recursive Sequence](./GeeksForGeeks/Easy/Recursive%20Sequence) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/recursive-sequence1611/1?page=1&category=Recursion&sortBy=difficulty) | Easy | 04 Dec 2026 | 02:28 pm |
 | 56 | [Ways to Reach the n'th Stair](./GeeksForGeeks/Medium/Ways%20to%20Reach%20the%20n'th%20Stair) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-ways-to-reach-the-nth-stair-1587115620/1) | Medium | 06 Dec 2026 | 07:17 pm |
 | 57 | [Tribonacci Number](./GeeksForGeeks/Easy/Tribonacci%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/tribonacci-number/1) | Easy | 06 Dec 2026 | 07:35 pm |
+| 58 | [Perfect Squares](./LeetCode/Medium/Perfect%20Squares) | [LeetCode](https://leetcode.com/problems/perfect-squares/) | Medium | 06 Dec 2026 | 09:09 pm |
