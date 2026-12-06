@@ -1,12 +1,12 @@
 {
-  "totalSolved": 59,
+  "totalSolved": 60,
   "currentStreak": 1,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
     "easy": 25,
-    "medium": 25,
+    "medium": 26,
     "hard": 3,
     "basic": 6
   },
@@ -69,7 +69,8 @@
     "GeeksForGeeks_Ways_to_Reach_the_n'th_Stair": true,
     "GeeksForGeeks_Tribonacci_Number": true,
     "LeetCode_Perfect_Squares": true,
-    "GeeksForGeeks_Min_Cost_Climbing_Stairs": true
+    "GeeksForGeeks_Min_Cost_Climbing_Stairs": true,
+    "GeeksForGeeks_Maximize_The_Cut_Segments": true
   },
   "activityHistory": {
     "2026-09-08": 1,
@@ -97,12 +98,13 @@
     "2026-11-28": 1,
     "2026-12-03": 1,
     "2026-12-04": 1,
-    "2026-12-06": 4
+    "2026-12-06": 5
   },
   "todayProblems": [
     "Ways to Reach the n'th Stair",
     "Tribonacci Number",
     "Perfect Squares",
-    "Min Cost Climbing Stairs"
+    "Min Cost Climbing Stairs",
+    "Maximize The Cut Segments"
   ]
 }

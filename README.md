@@ -59,3 +59,4 @@
 | 57 | [Tribonacci Number](./GeeksForGeeks/Easy/Tribonacci%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/tribonacci-number/1) | Easy | 06 Dec 2026 | 07:35 pm |
 | 58 | [Perfect Squares](./LeetCode/Medium/Perfect%20Squares) | [LeetCode](https://leetcode.com/problems/perfect-squares/) | Medium | 06 Dec 2026 | 09:09 pm |
 | 59 | [Min Cost Climbing Stairs](./GeeksForGeeks/Medium/Min%20Cost%20Climbing%20Stairs) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/min-cost-climbing-stairs/1) | Medium | 06 Dec 2026 | 09:23 pm |
+| 60 | [Maximize The Cut Segments](./GeeksForGeeks/Medium/Maximize%20The%20Cut%20Segments) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/cutted-segments1642/1) | Medium | 06 Dec 2026 | 10:14 pm |
