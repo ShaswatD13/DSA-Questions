@@ -1,12 +1,12 @@
 {
-  "totalSolved": 55,
-  "currentStreak": 2,
+  "totalSolved": 56,
+  "currentStreak": 1,
   "maxStreak": 4,
-  "lastSyncDate": "2026-12-04",
+  "lastSyncDate": "2026-12-06",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 24,
-    "medium": 22,
+    "medium": 23,
     "hard": 3,
     "basic": 6
   },
@@ -65,7 +65,8 @@
     "LeetCode_Middle_of_the_Linked_List": true,
     "LeetCode_Climbing_Stairs": true,
     "LeetCode_K-diff_Pairs_in_an_Array": true,
-    "GeeksForGeeks_Recursive_Sequence": true
+    "GeeksForGeeks_Recursive_Sequence": true,
+    "GeeksForGeeks_Ways_to_Reach_the_n'th_Stair": true
   },
   "activityHistory": {
     "2026-09-08": 1,
@@ -92,9 +93,10 @@
     "2026-11-24": 1,
     "2026-11-28": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-06": 1
   },
   "todayProblems": [
-    "Recursive Sequence"
+    "Ways to Reach the n'th Stair"
   ]
 }
