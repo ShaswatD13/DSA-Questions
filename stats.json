@@ -1,12 +1,12 @@
 {
-  "totalSolved": 60,
-  "currentStreak": 1,
+  "totalSolved": 61,
+  "currentStreak": 2,
   "maxStreak": 4,
-  "lastSyncDate": "2026-12-06",
-  "todayCount": 5,
+  "lastSyncDate": "2026-12-07",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 25,
-    "medium": 26,
+    "medium": 27,
     "hard": 3,
     "basic": 6
   },
@@ -70,7 +70,8 @@
     "GeeksForGeeks_Tribonacci_Number": true,
     "LeetCode_Perfect_Squares": true,
     "GeeksForGeeks_Min_Cost_Climbing_Stairs": true,
-    "GeeksForGeeks_Maximize_The_Cut_Segments": true
+    "GeeksForGeeks_Maximize_The_Cut_Segments": true,
+    "LeetCode_House_Robber": true
   },
   "activityHistory": {
     "2026-09-08": 1,
@@ -98,13 +99,10 @@
     "2026-11-28": 1,
     "2026-12-03": 1,
     "2026-12-04": 1,
-    "2026-12-06": 5
+    "2026-12-06": 5,
+    "2026-12-07": 1
   },
   "todayProblems": [
-    "Ways to Reach the n'th Stair",
-    "Tribonacci Number",
-    "Perfect Squares",
-    "Min Cost Climbing Stairs",
-    "Maximize The Cut Segments"
+    "House Robber"
   ]
 }
