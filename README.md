@@ -62,3 +62,4 @@
 | 60 | [Maximize The Cut Segments](./GeeksForGeeks/Medium/Maximize%20The%20Cut%20Segments) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/cutted-segments1642/1) | Medium | 06 Dec 2026 | 10:14 pm |
 | 61 | [House Robber](./LeetCode/Medium/House%20Robber) | [LeetCode](https://leetcode.com/problems/house-robber/) | Medium | 07 Dec 2026 | 09:40 am |
 | 62 | [House Robber II](./LeetCode/Medium/House%20Robber%20II) | [LeetCode](https://leetcode.com/problems/house-robber-ii/) | Medium | 07 Dec 2026 | 10:31 am |
+| 63 | [Longest Common Subsequence](./LeetCode/Medium/Longest%20Common%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-common-subsequence/) | Medium | 09 Dec 2026 | 11:08 am |

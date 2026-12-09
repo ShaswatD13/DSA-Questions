@@ -1,12 +1,12 @@
 {
-  "totalSolved": 62,
-  "currentStreak": 2,
+  "totalSolved": 63,
+  "currentStreak": 1,
   "maxStreak": 4,
-  "lastSyncDate": "2026-12-07",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-09",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 25,
-    "medium": 28,
+    "medium": 29,
     "hard": 3,
     "basic": 6
   },
@@ -72,7 +72,8 @@
     "GeeksForGeeks_Min_Cost_Climbing_Stairs": true,
     "GeeksForGeeks_Maximize_The_Cut_Segments": true,
     "LeetCode_House_Robber": true,
-    "LeetCode_House_Robber_II": true
+    "LeetCode_House_Robber_II": true,
+    "LeetCode_Longest_Common_Subsequence": true
   },
   "activityHistory": {
     "2026-09-08": 1,
@@ -101,10 +102,10 @@
     "2026-12-03": 1,
     "2026-12-04": 1,
     "2026-12-06": 5,
-    "2026-12-07": 2
+    "2026-12-07": 2,
+    "2026-12-09": 1
   },
   "todayProblems": [
-    "House Robber",
-    "House Robber II"
+    "Longest Common Subsequence"
   ]
 }
