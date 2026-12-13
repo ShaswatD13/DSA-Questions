@@ -63,3 +63,4 @@
 | 61 | [House Robber](./LeetCode/Medium/House%20Robber) | [LeetCode](https://leetcode.com/problems/house-robber/) | Medium | 07 Dec 2026 | 09:40 am |
 | 62 | [House Robber II](./LeetCode/Medium/House%20Robber%20II) | [LeetCode](https://leetcode.com/problems/house-robber-ii/) | Medium | 07 Dec 2026 | 10:31 am |
 | 63 | [Longest Common Subsequence](./LeetCode/Medium/Longest%20Common%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-common-subsequence/) | Medium | 09 Dec 2026 | 11:08 am |
+| 64 | [Rat in Maze](./GeeksForGeeks/Medium/Rat%20in%20Maze) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1) | Medium | 13 Dec 2026 | 07:38 pm |
