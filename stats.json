@@ -1,12 +1,12 @@
 {
-  "totalSolved": 64,
+  "totalSolved": 65,
   "currentStreak": 1,
   "maxStreak": 4,
   "lastSyncDate": "2026-12-13",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 25,
-    "medium": 30,
+    "medium": 31,
     "hard": 3,
     "basic": 6
   },
@@ -74,7 +74,8 @@
     "LeetCode_House_Robber": true,
     "LeetCode_House_Robber_II": true,
     "LeetCode_Longest_Common_Subsequence": true,
-    "GeeksForGeeks_Rat_in_Maze": true
+    "GeeksForGeeks_Rat_in_Maze": true,
+    "GeeksForGeeks_0_-_1_Knapsack_Problem": true
   },
   "activityHistory": {
     "2026-09-08": 1,
@@ -105,9 +106,10 @@
     "2026-12-06": 5,
     "2026-12-07": 2,
     "2026-12-09": 1,
-    "2026-12-13": 1
+    "2026-12-13": 2
   },
   "todayProblems": [
-    "Rat in Maze"
+    "Rat in Maze",
+    "0 - 1 Knapsack Problem"
   ]
 }
