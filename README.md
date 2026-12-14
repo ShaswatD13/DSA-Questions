@@ -67,3 +67,4 @@
 | 65 | [0 - 1 Knapsack Problem](./GeeksForGeeks/Medium/0%20-%201%20Knapsack%20Problem) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1) | Medium | 13 Dec 2026 | 10:49 pm |
 | 66 | [Knapsack with Duplicate Items](./GeeksForGeeks/Medium/Knapsack%20with%20Duplicate%20Items) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1) | Medium | 13 Dec 2026 | 11:02 pm |
 | 67 | [Paint N Houses](./GeeksForGeeks/Medium/Paint%20N%20Houses) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/distinct-coloring--170645/1) | Medium | 14 Dec 2026 | 08:20 am |
+| 68 | [Partition Equal Subset Sum](./LeetCode/Medium/Partition%20Equal%20Subset%20Sum) | [LeetCode](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | 15 Dec 2026 | 01:29 am |
