@@ -1,11 +1,11 @@
 {
-  "totalSolved": 68,
-  "currentStreak": 3,
+  "totalSolved": 69,
+  "currentStreak": 1,
   "maxStreak": 4,
-  "lastSyncDate": "2026-12-15",
+  "lastSyncDate": "2026-12-17",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 25,
+    "easy": 26,
     "medium": 34,
     "hard": 3,
     "basic": 6
@@ -78,7 +78,8 @@
     "GeeksForGeeks_0_-_1_Knapsack_Problem": true,
     "GeeksForGeeks_Knapsack_with_Duplicate_Items": true,
     "GeeksForGeeks_Paint_N_Houses": true,
-    "LeetCode_Partition_Equal_Subset_Sum": true
+    "LeetCode_Partition_Equal_Subset_Sum": true,
+    "GeeksForGeeks_Fractional_Knapsack": true
   },
   "activityHistory": {
     "2026-09-08": 1,
@@ -111,9 +112,10 @@
     "2026-12-09": 1,
     "2026-12-13": 3,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-17": 1
   },
   "todayProblems": [
-    "Partition Equal Subset Sum"
+    "Fractional Knapsack"
   ]
 }
